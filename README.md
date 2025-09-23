@@ -119,12 +119,18 @@ This project has been customized from the original template with the following k
 - ✅ User/Admin role toggle (UI only, not role-based)
 - ✅ Supabase connection working with environment variables
 - ✅ Sign in/out functionality
+- ✅ **Database integration tested and working**
+  - Test tables created (profiles, test_data)
+  - Real-time database status monitoring
+  - Sample data display with 4 test items
+  - Row Level Security policies configured
 
 **Development Notes:**
 - Run `npm run dev` from `/home/eric/projects/horizon_demo/` (root directory)
 - App serves from root `app/` directory, NOT `with-supabase-app/app/`
 - Environment variables are copied to root `.env.local` file
 - All modifications should be made to files in the ROOT directory structure
+- **Database setup**: Run `setup_test_tables.sql` in Supabase SQL Editor (see `DATABASE_SETUP.md`)
 
 **Next Steps Ideas:**
 - Add role-based authentication (real admin/user system)

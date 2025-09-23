@@ -15,6 +15,7 @@ export default function ProtectedPage() {
   const [user, setUser] = useState<any>(null);
   const [userRole, setUserRole] = useState<UserRole>("user");
   const [dbStatus, setDbStatus] = useState<"connected" | "disconnected" | "checking">("checking");
+  const [testData, setTestData] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const router = useRouter();
   const supabase = createClient();
@@ -22,6 +23,7 @@ export default function ProtectedPage() {
   useEffect(() => {
     checkAuth();
     checkDbStatus();
+    loadTestData();
   }, []);
 
   const checkAuth = async () => {
@@ -36,10 +38,26 @@ export default function ProtectedPage() {
 
   const checkDbStatus = async () => {
     try {
-      const { data, error } = await supabase.from('information_schema.tables').select('table_name').limit(1);
+      // Try to query our test_data table instead of system tables
+      const { data, error } = await supabase.from('test_data').select('id').limit(1);
       setDbStatus(error ? "disconnected" : "connected");
     } catch (error) {
       setDbStatus("disconnected");
+    }
+  };
+
+  const loadTestData = async () => {
+    try {
+      const { data, error } = await supabase
+        .from('test_data')
+        .select('*')
+        .order('created_at', { ascending: false });
+
+      if (!error && data) {
+        setTestData(data);
+      }
+    } catch (error) {
+      console.log('Error loading test data:', error);
     }
   };
 
@@ -50,6 +68,12 @@ export default function ProtectedPage() {
 
   const toggleUserRole = () => {
     setUserRole(userRole === "user" ? "admin" : "user");
+  };
+
+  const refreshAll = async () => {
+    setDbStatus("checking");
+    await checkDbStatus();
+    await loadTestData();
   };
 
   if (loading) {
@@ -129,10 +153,10 @@ export default function ProtectedPage() {
             <Button
               variant="outline"
               size="sm"
-              onClick={checkDbStatus}
+              onClick={refreshAll}
               className="mt-3"
             >
-              Refresh Status
+              Refresh Status & Data
             </Button>
           </CardContent>
         </Card>
@@ -150,6 +174,49 @@ export default function ProtectedPage() {
               <div><strong>Last Sign In:</strong> {user?.last_sign_in_at ? new Date(user.last_sign_in_at).toLocaleString() : "N/A"}</div>
               <div><strong>Created:</strong> {user?.created_at ? new Date(user.created_at).toLocaleString() : "N/A"}</div>
             </div>
+          </CardContent>
+        </Card>
+
+        {/* Test Data Display */}
+        <Card>
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <Database className="w-5 h-5" />
+              Test Data
+            </CardTitle>
+            <CardDescription>
+              Sample data from the database ({testData.length} items)
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            {testData.length > 0 ? (
+              <div className="space-y-3">
+                {testData.map((item) => (
+                  <div key={item.id} className="border rounded-lg p-3 space-y-2">
+                    <div className="flex justify-between items-start">
+                      <h4 className="font-medium">{item.title}</h4>
+                      <Badge variant={item.status === 'active' ? 'default' : 'secondary'}>
+                        {item.status}
+                      </Badge>
+                    </div>
+                    {item.description && (
+                      <p className="text-sm text-gray-600 dark:text-gray-400">{item.description}</p>
+                    )}
+                    <div className="text-xs text-gray-500">
+                      ID: {item.id} | Created: {new Date(item.created_at).toLocaleDateString()}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="text-center py-8 text-gray-500">
+                <Database className="w-12 h-12 mx-auto mb-3 opacity-50" />
+                <p>No test data found</p>
+                <p className="text-sm mt-1">
+                  Run the setup_test_tables.sql script in Supabase to create sample data
+                </p>
+              </div>
+            )}
           </CardContent>
         </Card>
       </div>
