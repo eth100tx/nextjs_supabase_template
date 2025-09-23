@@ -132,6 +132,14 @@ This project has been customized from the original template with the following k
 - All modifications should be made to files in the ROOT directory structure
 - **Database setup**: Run `setup_test_tables.sql` in Supabase SQL Editor (see `DATABASE_SETUP.md`)
 
+**Testing & Automation:**
+- ✅ **MCP Playwright integration tested and working**
+  - Browser automation successfully connects to http://localhost:3000
+  - Login functionality verified with test credentials
+  - Dashboard navigation confirmed working
+  - **Test login credentials**: eric@hennenhoefer.org / 123456
+  - All major user flows automated and accessible via Playwright MCP
+
 **Next Steps Ideas:**
 - Add role-based authentication (real admin/user system)
 - Implement database operations based on role

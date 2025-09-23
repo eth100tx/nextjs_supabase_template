@@ -1,0 +1,143 @@
+Got it — here’s a **revised high-level PRD draft** that incorporates your clarifications about PDF parsing, commission code versioning, title company outputs, and the final broker sign-off.
+
+---
+
+# Product Requirements Document (PRD)
+
+**Project:** Real Estate Commission & Transaction Management System
+**Scope:** Austin, TX Brokerage
+**Hosting:** Next.js (Vercel) + Supabase (Postgres, Auth, Storage)
+
+---
+
+## 1. Overview
+
+A web platform to manage **real estate transactions, commissions, and reporting**.
+
+* **Agents** upload required PDFs or use admin entry, view extracted data, and track their commissions and transaction status.
+* **Brokers/Admins** validate data, approve commissions, mark payments, close transactions, and generate required reports.
+* **Core Deliverable:** Accurate, auditable commission calculation using multi-tiered commission plans.
+
+---
+
+## 2. Roles & Permissions
+
+### Agents
+
+* Upload TREC contract & listing agreement (Supabase Storage).
+* View parsed data side-by-side with original PDF.
+* Make corrections/edits to parsed fields → stored in an **edits log**.
+* Add comments (visible to broker).
+* Track status: Submitted → Approved → Paid → Closed.
+* View historical commissions and reports.
+
+### Brokers/Admins
+
+* Review parsed PDFs & agent edits (with highlight of modified fields).
+* Add comments (broker-only, with option to mark visible to agent).
+* Approve/reject transactions.
+* Assign commission plans (with effective dates).
+* Generate reports:
+
+  * Title company payout reports (property, agent, amount).
+  * Brokerage reports (monthly totals, agent YTD, per-transaction detail).
+* Mark transactions as **Paid** and then **Closed**.
+
+---
+
+## 3. Key Features
+
+### 3.1 PDF Parsing & Storage
+
+* Store PDFs in Supabase Storage, hashed & versioned.
+* Use a parsing library (e.g. pdf-lib, pdf.js, or server-side PyPDF2/PDFPlumber) to extract tagged form fields.
+* Display parsed fields alongside the PDF viewer.
+* Highlight mismatches or edited values.
+* Keep original PDF immutable for audit purposes.
+
+### 3.2 Transaction Workflow
+
+1. **Submitted** – Agent uploads PDFs.
+2. **Review** – Parsed data displayed; broker validates.
+3. **Approval** – Broker signs off; commission calculated.
+4. **Paid** – Payment recorded (via title company).
+5. **Closed** – Final broker confirmation; locked for history.
+
+### 3.3 Commission Plans
+
+* Stored as JSON tier structures.
+* Plans have **effective dates**; if changed, a new plan code is created.
+* Each transaction stores:
+
+  * Applied plan code.
+  * Commission amount calculated at submission.
+  * Snapshot of YTD cumulative totals at calculation time (for audit).
+* Reports show commissions grouped by plan code when multiple plans exist in the same year.
+
+### 3.4 Commission Calculation
+
+* Commission based on:
+
+  * Brokerage’s side of the commission.
+  * YTD cumulative volume (looked up at calculation time).
+* Calculation output shown to:
+
+  * Agent (before approval).
+  * Broker (at approval).
+  * Title company (amount only).
+* Example breakdown:
+
+  * Property value: \$750,000
+  * Brokerage commission: 3% = \$22,500
+  * Agent share (tier applied): 70% = \$15,750
+
+### 3.5 Reporting
+
+* **Agent Reports**: YTD summary, transaction detail.
+* **Brokerage Reports**: Monthly totals, commissions by agent, cumulative brokerage revenue.
+* **Title Company Reports**: Export listing (property, agent, payout amount).
+* All reports auditable with: PDFs, parsed values, applied commission plan, edits log.
+
+---
+
+## 4. UI & Pages
+
+### Agent
+
+* **Dashboard**: Transaction list + statuses.
+* **New Submission**: Upload PDFs → parsed fields displayed → edit fields.
+* **Transaction Detail**: PDF viewer + extracted data + commission preview + comments.
+* **Reports**: YTD + downloadable CSV/PDF.
+
+### Admin
+
+* **Dashboard**: Pending transactions + quick links.
+* **Review Transaction**: PDF viewer + parsed fields + agent edits (highlighted) + broker comment box.
+* **Commission Plans**: Create/edit plans with effective dates; assign to agents.
+* **Reports**:
+
+  * Title company payout sheets.
+  * Monthly broker/agent reports.
+* **Close Transaction**: Final step after payment marked.
+
+---
+
+## 5. Technical Notes
+
+* **PDF parsing:** assume form-field PDFs (tagged/text based). Library TBD (pdf-lib, pdf.js, or backend parser).
+* **Storage:** Supabase Storage (files hashed, referenced by transaction).
+* **Database:** Supabase Postgres (agents, brokers, transactions, commission\_plans, comments, edits).
+* **Auth:** Supabase Auth (role-based access).
+* **Hosting:** Vercel (Next.js).
+
+---
+
+## 6. Open Points
+
+1. Final decision on PDF parsing lib (browser vs server).
+2. Required export format for **title company payout reports** (CSV, PDF, both?).
+3. Audit trail retention policy (e.g., how long to keep immutable PDFs + edits).
+4. Does the broker need bulk approval workflows, or only per-transaction?
+
+---
+
