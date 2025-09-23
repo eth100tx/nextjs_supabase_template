@@ -98,6 +98,42 @@ If you wish to just develop locally and not deploy to Vercel, [follow the steps 
 
 Please file feedback and issues over on the [Supabase GitHub org](https://github.com/supabase/supabase/issues/new/choose).
 
+## 🔄 Current Project Status
+
+### Modified Structure
+This project has been customized from the original template with the following key changes:
+
+**Directory Structure:**
+- **Root app**: `/home/eric/projects/horizon_demo/app/` (actively served at http://localhost:3000)
+- **Template copy**: `/home/eric/projects/horizon_demo/with-supabase-app/` (reference copy)
+- **Environment variables**: `.env.local` exists at BOTH levels (root is active)
+
+**Modified Files:**
+- `app/page.tsx`: Landing page converted to auth form
+- `app/protected/page.tsx`: Dashboard with DB status and user/admin toggle
+- `components/login-form.tsx`: Existing login component (redirects to /protected)
+
+**Current Features:**
+- ✅ Clean auth landing page at `/`
+- ✅ Dashboard with database status indicator at `/protected`
+- ✅ User/Admin role toggle (UI only, not role-based)
+- ✅ Supabase connection working with environment variables
+- ✅ Sign in/out functionality
+
+**Development Notes:**
+- Run `npm run dev` from `/home/eric/projects/horizon_demo/` (root directory)
+- App serves from root `app/` directory, NOT `with-supabase-app/app/`
+- Environment variables are copied to root `.env.local` file
+- All modifications should be made to files in the ROOT directory structure
+
+**Next Steps Ideas:**
+- Add role-based authentication (real admin/user system)
+- Implement database operations based on role
+- Add more dashboard features
+- Set up proper user management
+
+### Original Template Info
+
 ## More Supabase examples
 
 - [Next.js Subscription Payments Starter](https://github.com/vercel/nextjs-subscription-payments)

@@ -1,0 +1,92 @@
+[
+  {
+    "brokerage_id": "brkg_0c768217",
+    "legal_name": "Quiet Dog Brokerage LLC",
+    "doing_business_as": "Quiet Dog Brokerage",
+    "license_number": "TREC-770487",
+    "address": {
+      "street": "1924 Congress Ave",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78716"
+    },
+    "phone": "(512) 342-2679",
+    "email": "info@quietdogrealty.com",
+    "city_served": "Austin, TX"
+  },
+  {
+    "brokerage_id": "brkg_126d9504",
+    "legal_name": "Capital City Realty Group LLC",
+    "doing_business_as": "Capital City Realty Group",
+    "license_number": "TREC-809570",
+    "address": {
+      "street": "9035 South Lamar Blvd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78703"
+    },
+    "phone": "(512) 295-4582",
+    "email": "contact@capcityrealty.com",
+    "city_served": "Austin, TX"
+  },
+  {
+    "brokerage_id": "brkg_d9b6194e",
+    "legal_name": "Vivid Homes ATX LLC",
+    "doing_business_as": "Vivid Homes ATX",
+    "license_number": "TREC-343962",
+    "address": {
+      "street": "8379 Oltorf St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78713"
+    },
+    "phone": "(737) 425-8359",
+    "email": "contact@vividhomesatx.com",
+    "city_served": "Austin, TX"
+  },
+  {
+    "brokerage_id": "brkg_509bbcce",
+    "legal_name": "Bat City Brokers LLC",
+    "doing_business_as": "Bat City Brokers",
+    "license_number": "TREC-717889",
+    "address": {
+      "street": "4657 Congress Ave",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78711"
+    },
+    "phone": "(737) 548-5552",
+    "email": "contact@batcitybrokers.com",
+    "city_served": "Austin, TX"
+  },
+  {
+    "brokerage_id": "brkg_be516aa6",
+    "legal_name": "Live Oak Realty Partners LLC",
+    "doing_business_as": "Live Oak Realty Partners",
+    "license_number": "TREC-263032",
+    "address": {
+      "street": "3627 Airport Blvd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78725"
+    },
+    "phone": "(512) 567-6635",
+    "email": "contact@liveoakrealty.co",
+    "city_served": "Austin, TX"
+  },
+  {
+    "brokerage_id": "brkg_62a841ea",
+    "legal_name": "Bluebonnet Estates & Co. LLC",
+    "doing_business_as": "Bluebonnet Estates & Co.",
+    "license_number": "TREC-733052",
+    "address": {
+      "street": "4433 Guadalupe St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78735"
+    },
+    "phone": "(512) 587-2291",
+    "email": "contact@bluebonnetestates.com",
+    "city_served": "Austin, TX"
+  }
+]

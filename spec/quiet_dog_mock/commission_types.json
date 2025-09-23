@@ -1,0 +1,102 @@
+[
+  {
+    "commission_plan_id": "cmp_4dff0ee6",
+    "name": "Plan EE6",
+    "tiers": [
+      {
+        "up_to_cumulative_volume": 358093,
+        "agent_share_percent_of_brokerage_commission": 43
+      },
+      {
+        "up_to_cumulative_volume": 723882,
+        "agent_share_percent_of_brokerage_commission": 46
+      },
+      {
+        "up_to_cumulative_volume": 1129312,
+        "agent_share_percent_of_brokerage_commission": 74
+      },
+      {
+        "up_to_cumulative_volume": 1894545,
+        "agent_share_percent_of_brokerage_commission": 75
+      }
+    ],
+    "flat_adjustment_per_transaction": 0,
+    "notes": "Graduated payout based on cumulative YTD transaction volume. Percent applies to brokerage\u2019s side of the commission."
+  },
+  {
+    "commission_plan_id": "cmp_0396fd55",
+    "name": "Plan D55",
+    "tiers": [
+      {
+        "up_to_cumulative_volume": 548779,
+        "agent_share_percent_of_brokerage_commission": 70
+      },
+      {
+        "up_to_cumulative_volume": 1052312,
+        "agent_share_percent_of_brokerage_commission": 71
+      },
+      {
+        "above_cumulative_volume": 1052312,
+        "agent_share_percent_of_brokerage_commission": 75
+      }
+    ],
+    "flat_adjustment_per_transaction": 0,
+    "notes": "Graduated payout based on cumulative YTD transaction volume. Percent applies to brokerage\u2019s side of the commission."
+  },
+  {
+    "commission_plan_id": "cmp_f2cab19a",
+    "name": "Plan 19A",
+    "tiers": [
+      {
+        "up_to_cumulative_volume": 204520,
+        "agent_share_percent_of_brokerage_commission": 56
+      },
+      {
+        "up_to_cumulative_volume": 994764,
+        "agent_share_percent_of_brokerage_commission": 64
+      }
+    ],
+    "flat_adjustment_per_transaction": -150,
+    "notes": "Graduated payout based on cumulative YTD transaction volume. Percent applies to brokerage\u2019s side of the commission."
+  },
+  {
+    "commission_plan_id": "cmp_3217e8ad",
+    "name": "Plan 8AD",
+    "tiers": [
+      {
+        "up_to_cumulative_volume": 1087110,
+        "agent_share_percent_of_brokerage_commission": 49
+      },
+      {
+        "up_to_cumulative_volume": 1660858,
+        "agent_share_percent_of_brokerage_commission": 71
+      },
+      {
+        "up_to_cumulative_volume": 1731980,
+        "agent_share_percent_of_brokerage_commission": 75
+      },
+      {
+        "above_cumulative_volume": 1731980,
+        "agent_share_percent_of_brokerage_commission": 63
+      }
+    ],
+    "flat_adjustment_per_transaction": 0,
+    "notes": "Graduated payout based on cumulative YTD transaction volume. Percent applies to brokerage\u2019s side of the commission."
+  },
+  {
+    "commission_plan_id": "cmp_c3759ea4",
+    "name": "Plan EA4",
+    "tiers": [
+      {
+        "up_to_cumulative_volume": 1768618,
+        "agent_share_percent_of_brokerage_commission": 60
+      },
+      {
+        "above_cumulative_volume": 1768618,
+        "agent_share_percent_of_brokerage_commission": 80
+      }
+    ],
+    "flat_adjustment_per_transaction": 500,
+    "notes": "Graduated payout based on cumulative YTD transaction volume. Percent applies to brokerage\u2019s side of the commission."
+  }
+]

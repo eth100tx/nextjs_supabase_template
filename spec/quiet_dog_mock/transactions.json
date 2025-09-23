@@ -1,0 +1,1712 @@
+[
+  {
+    "transaction_id": "txn_956721b8",
+    "property": {
+      "street": "2244 Riverside Dr",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78749",
+      "county": "Travis",
+      "legal_description": "Lot 30, Block 2, Barton Creek West"
+    },
+    "parties": {
+      "seller_name": "Sydney Ng",
+      "buyer_name": "Harper Patel"
+    },
+    "price": 740000,
+    "trec": {
+      "sales_price_total": 740000,
+      "cash_portion": 222000,
+      "financing_type": "FHA",
+      "earnest_money": 10000,
+      "option_fee": 250,
+      "title_company": "Stewart Title Austin",
+      "hoa": "Mueller Community HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-07-26"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 775968,
+      "listing_commission_percent": 0.025,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_fbbae6fb",
+        "agent_name": "Elliot Hernandez",
+        "commission_percent": 0.025,
+        "commission_amount": 18500.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_2a03480f",
+        "agent_name": "Morgan Young",
+        "commission_percent": 0.03,
+        "commission_amount": 22200.0
+      }
+    },
+    "title_company": "Stewart Title Austin",
+    "status": "Closed",
+    "close_date": "2025-07-26",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_68a0903e",
+    "property": {
+      "street": "9186 Riverside Dr Apt 54",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78757",
+      "county": "Travis",
+      "legal_description": "Lot 5, Block 5, Barton Creek West"
+    },
+    "parties": {
+      "seller_name": "Shawn Patel",
+      "buyer_name": "Emerson Scott"
+    },
+    "price": 314000,
+    "trec": {
+      "sales_price_total": 314000,
+      "cash_portion": 62800,
+      "financing_type": "FHA",
+      "earnest_money": 5000,
+      "option_fee": 500,
+      "title_company": "Texas National Title",
+      "hoa": "Circle C Ranch HOA",
+      "seller_contribution": 3140,
+      "close_date": "2025-01-09"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 339713,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_81be6b85",
+        "agent_name": "Kendall Ng",
+        "commission_percent": 0.0325,
+        "commission_amount": 10205.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_509bbcce",
+        "brokerage_name": "Bat City Brokers",
+        "agent_id": "agt_041a4db7",
+        "agent_name": "Rory Scott",
+        "commission_percent": 0.025,
+        "commission_amount": 7850.0
+      }
+    },
+    "title_company": "Texas National Title",
+    "status": "Closed",
+    "close_date": "2025-01-09",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_f912fe5a",
+    "property": {
+      "street": "2243 MLK Jr Blvd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78729",
+      "county": "Travis",
+      "legal_description": "Lot 18, Block 7, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Avery Patel",
+      "buyer_name": "Taylor Lopez"
+    },
+    "price": 365000,
+    "trec": {
+      "sales_price_total": 365000,
+      "cash_portion": 73000,
+      "financing_type": "Cash",
+      "earnest_money": 3000,
+      "option_fee": 500,
+      "title_company": "Stewart Title Austin",
+      "hoa": "Barton Hills HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-06-24"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 374421,
+      "listing_commission_percent": 0.03,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_d9b6194e",
+        "brokerage_name": "Vivid Homes ATX",
+        "agent_id": "agt_4e67eb92",
+        "agent_name": "Kayden Lopez",
+        "commission_percent": 0.03,
+        "commission_amount": 10950.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_fbbae6fb",
+        "agent_name": "Elliot Hernandez",
+        "commission_percent": 0.03,
+        "commission_amount": 10950.0
+      }
+    },
+    "title_company": "Stewart Title Austin",
+    "status": "Closed",
+    "close_date": "2025-06-24",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_505e6b05",
+    "property": {
+      "street": "2632 Manor Rd Apt 91",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78757",
+      "county": "Travis",
+      "legal_description": "Lot 14, Block 1, Mueller"
+    },
+    "parties": {
+      "seller_name": "Emerson Hernandez",
+      "buyer_name": "Dakota Young"
+    },
+    "price": 1104000,
+    "trec": {
+      "sales_price_total": 1104000,
+      "cash_portion": 220800,
+      "financing_type": "Cash",
+      "earnest_money": 10000,
+      "option_fee": 250,
+      "title_company": "Austin Title",
+      "hoa": "Barton Hills HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-08-01"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 1055726,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_2a03480f",
+        "agent_name": "Morgan Young",
+        "commission_percent": 0.035,
+        "commission_amount": 38640.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_fbbae6fb",
+        "agent_name": "Elliot Hernandez",
+        "commission_percent": 0.025,
+        "commission_amount": 27600.0
+      }
+    },
+    "title_company": "Austin Title",
+    "status": "Closed",
+    "close_date": "2025-08-01",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_8a6df5c2",
+    "property": {
+      "street": "3264 South 1st St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78756",
+      "county": "Travis",
+      "legal_description": "Lot 3, Block 5, Circle C"
+    },
+    "parties": {
+      "seller_name": "Elliot Wright",
+      "buyer_name": "Kendall Scott"
+    },
+    "price": 2038000,
+    "trec": {
+      "sales_price_total": 2038000,
+      "cash_portion": 0,
+      "financing_type": "Conventional",
+      "earnest_money": 15000,
+      "option_fee": 350,
+      "title_company": "Stewart Title Austin",
+      "hoa": "Mueller Community HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-01-17"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 2198571,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_14f04ba3",
+        "agent_name": "Kayden Johnson",
+        "commission_percent": 0.035,
+        "commission_amount": 71330.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_d9b6194e",
+        "brokerage_name": "Vivid Homes ATX",
+        "agent_id": "agt_e74c56dd",
+        "agent_name": "Shawn Clark",
+        "commission_percent": 0.025,
+        "commission_amount": 50950.0
+      }
+    },
+    "title_company": "Stewart Title Austin",
+    "status": "Closed",
+    "close_date": "2025-01-17",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_ed849cf2",
+    "property": {
+      "street": "9546 Duval St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78746",
+      "county": "Travis",
+      "legal_description": "Lot 14, Block 1, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Rory Scott",
+      "buyer_name": "Finley Brown"
+    },
+    "price": 596000,
+    "trec": {
+      "sales_price_total": 596000,
+      "cash_portion": 119200,
+      "financing_type": "FHA",
+      "earnest_money": 10000,
+      "option_fee": 500,
+      "title_company": "Texas National Title",
+      "hoa": "None",
+      "seller_contribution": 0,
+      "close_date": "2025-07-21"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 575891,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_01da22c5",
+        "agent_name": "Parker Nguyen",
+        "commission_percent": 0.0325,
+        "commission_amount": 19370.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_509bbcce",
+        "brokerage_name": "Bat City Brokers",
+        "agent_id": "agt_041a4db7",
+        "agent_name": "Rory Scott",
+        "commission_percent": 0.025,
+        "commission_amount": 14900.0
+      }
+    },
+    "title_company": "Texas National Title",
+    "status": "Closed",
+    "close_date": "2025-07-21",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_c7ca7817",
+    "property": {
+      "street": "6988 South 1st St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78758",
+      "county": "Travis",
+      "legal_description": "Lot 6, Block 10, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Parker Walker",
+      "buyer_name": "Reese Garcia"
+    },
+    "price": 658000,
+    "trec": {
+      "sales_price_total": 658000,
+      "cash_portion": 197400,
+      "financing_type": "VA",
+      "earnest_money": 10000,
+      "option_fee": 500,
+      "title_company": "Stewart Title Austin",
+      "hoa": "None",
+      "seller_contribution": 0,
+      "close_date": "2025-04-13"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 675152,
+      "listing_commission_percent": 0.025,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_28e9ed98",
+        "agent_name": "Shawn Hernandez",
+        "commission_percent": 0.025,
+        "commission_amount": 16450.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_d32b0979",
+        "agent_name": "Alex Patel",
+        "commission_percent": 0.03,
+        "commission_amount": 19740.0
+      }
+    },
+    "title_company": "Stewart Title Austin",
+    "status": "Closed",
+    "close_date": "2025-04-13",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_f892aea1",
+    "property": {
+      "street": "1630 Manor Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78715",
+      "county": "Travis",
+      "legal_description": "Lot 26, Block 4, Mueller"
+    },
+    "parties": {
+      "seller_name": "Avery Johnson",
+      "buyer_name": "Quinn King"
+    },
+    "price": 549000,
+    "trec": {
+      "sales_price_total": 549000,
+      "cash_portion": 0,
+      "financing_type": "VA",
+      "earnest_money": 5000,
+      "option_fee": 150,
+      "title_company": "Stewart Title Austin",
+      "hoa": "None",
+      "seller_contribution": 5490,
+      "close_date": "2025-06-25"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 557961,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_8eee80ee",
+        "agent_name": "Reese Scott",
+        "commission_percent": 0.035,
+        "commission_amount": 19215.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_d32b0979",
+        "agent_name": "Alex Patel",
+        "commission_percent": 0.03,
+        "commission_amount": 16470.0
+      }
+    },
+    "title_company": "Stewart Title Austin",
+    "status": "Closed",
+    "close_date": "2025-06-25",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_7686ef4b",
+    "property": {
+      "street": "922 Bee Cave Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78755",
+      "county": "Travis",
+      "legal_description": "Lot 4, Block 8, Mueller"
+    },
+    "parties": {
+      "seller_name": "Dakota Allen",
+      "buyer_name": "Finley Wright"
+    },
+    "price": 1309000,
+    "trec": {
+      "sales_price_total": 1309000,
+      "cash_portion": 0,
+      "financing_type": "Cash",
+      "earnest_money": 3000,
+      "option_fee": 500,
+      "title_company": "Austin Title",
+      "hoa": "Mueller Community HOA",
+      "seller_contribution": 13090,
+      "close_date": "2025-08-30"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 1322021,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_71384f7f",
+        "agent_name": "Skye Nguyen",
+        "commission_percent": 0.035,
+        "commission_amount": 45815.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_be516aa6",
+        "brokerage_name": "Live Oak Realty Partners",
+        "agent_id": "agt_e60f2de0",
+        "agent_name": "Quinn Garcia",
+        "commission_percent": 0.03,
+        "commission_amount": 39270.0
+      }
+    },
+    "title_company": "Austin Title",
+    "status": "Closed",
+    "close_date": "2025-08-30",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_63400cb4",
+    "property": {
+      "street": "4599 Clarkson Ave",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78719",
+      "county": "Travis",
+      "legal_description": "Lot 8, Block 5, Circle C"
+    },
+    "parties": {
+      "seller_name": "Alex Scott",
+      "buyer_name": "Taylor Lopez"
+    },
+    "price": 2935000,
+    "trec": {
+      "sales_price_total": 2935000,
+      "cash_portion": 587000,
+      "financing_type": "VA",
+      "earnest_money": 10000,
+      "option_fee": 250,
+      "title_company": "Stewart Title Austin",
+      "hoa": "None",
+      "seller_contribution": 0,
+      "close_date": "2025-05-07"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 3115644,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_d32b0979",
+        "agent_name": "Alex Patel",
+        "commission_percent": 0.035,
+        "commission_amount": 102725.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_71384f7f",
+        "agent_name": "Skye Nguyen",
+        "commission_percent": 0.025,
+        "commission_amount": 73375.0
+      }
+    },
+    "title_company": "Stewart Title Austin",
+    "status": "Closed",
+    "close_date": "2025-05-07",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_8560fd79",
+    "property": {
+      "street": "9532 South 1st St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78723",
+      "county": "Travis",
+      "legal_description": "Lot 10, Block 7, Allandale"
+    },
+    "parties": {
+      "seller_name": "Reese Scott",
+      "buyer_name": "Dakota Ng"
+    },
+    "price": 361000,
+    "trec": {
+      "sales_price_total": 361000,
+      "cash_portion": 72200,
+      "financing_type": "VA",
+      "earnest_money": 3000,
+      "option_fee": 250,
+      "title_company": "Heritage Title Company",
+      "hoa": "Steiner Ranch HOA",
+      "seller_contribution": 3610,
+      "close_date": "2025-01-15"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 360867,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_d9b6194e",
+        "brokerage_name": "Vivid Homes ATX",
+        "agent_id": "agt_e74c56dd",
+        "agent_name": "Shawn Clark",
+        "commission_percent": 0.035,
+        "commission_amount": 12635.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_1895024f",
+        "agent_name": "Casey Lewis",
+        "commission_percent": 0.03,
+        "commission_amount": 10830.0
+      }
+    },
+    "title_company": "Heritage Title Company",
+    "status": "Closed",
+    "close_date": "2025-01-15",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_4e5b53b3",
+    "property": {
+      "street": "6555 William Cannon Dr",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78702",
+      "county": "Travis",
+      "legal_description": "Lot 3, Block 7, Mueller"
+    },
+    "parties": {
+      "seller_name": "Payton Allen",
+      "buyer_name": "Casey Johnson"
+    },
+    "price": 2476000,
+    "trec": {
+      "sales_price_total": 2476000,
+      "cash_portion": 742800,
+      "financing_type": "VA",
+      "earnest_money": 5000,
+      "option_fee": 500,
+      "title_company": "Austin Title",
+      "hoa": "None",
+      "seller_contribution": 24760,
+      "close_date": "2025-01-18"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 2496621,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_509bbcce",
+        "brokerage_name": "Bat City Brokers",
+        "agent_id": "agt_947d5771",
+        "agent_name": "Sydney Patel",
+        "commission_percent": 0.035,
+        "commission_amount": 86660.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_d12e71da",
+        "agent_name": "Emerson Davis",
+        "commission_percent": 0.025,
+        "commission_amount": 61900.0
+      }
+    },
+    "title_company": "Austin Title",
+    "status": "Closed",
+    "close_date": "2025-01-18",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_2a1a71d4",
+    "property": {
+      "street": "3773 South Lamar Blvd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78742",
+      "county": "Travis",
+      "legal_description": "Lot 2, Block 1, Mueller"
+    },
+    "parties": {
+      "seller_name": "Drew Garcia",
+      "buyer_name": "Rowan Lopez"
+    },
+    "price": 483000,
+    "trec": {
+      "sales_price_total": 483000,
+      "cash_portion": 96600,
+      "financing_type": "FHA",
+      "earnest_money": 3000,
+      "option_fee": 500,
+      "title_company": "Independence Title",
+      "hoa": "None",
+      "seller_contribution": 0,
+      "close_date": "2025-07-03"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 479009,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_be516aa6",
+        "brokerage_name": "Live Oak Realty Partners",
+        "agent_id": "agt_ebc94a49",
+        "agent_name": "Jamie King",
+        "commission_percent": 0.0325,
+        "commission_amount": 15697.5
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_d12e71da",
+        "agent_name": "Emerson Davis",
+        "commission_percent": 0.03,
+        "commission_amount": 14490.0
+      }
+    },
+    "title_company": "Independence Title",
+    "status": "Closed",
+    "close_date": "2025-07-03",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_49f14773",
+    "property": {
+      "street": "9533 South 1st St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78746",
+      "county": "Travis",
+      "legal_description": "Lot 7, Block 2, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Sage Davis",
+      "buyer_name": "Morgan Clark"
+    },
+    "price": 454000,
+    "trec": {
+      "sales_price_total": 454000,
+      "cash_portion": 0,
+      "financing_type": "Cash",
+      "earnest_money": 5000,
+      "option_fee": 350,
+      "title_company": "Independence Title",
+      "hoa": "None",
+      "seller_contribution": 0,
+      "close_date": "2025-06-13"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 483525,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_2a03480f",
+        "agent_name": "Morgan Young",
+        "commission_percent": 0.035,
+        "commission_amount": 15890.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_01da22c5",
+        "agent_name": "Parker Nguyen",
+        "commission_percent": 0.03,
+        "commission_amount": 13620.0
+      }
+    },
+    "title_company": "Independence Title",
+    "status": "Closed",
+    "close_date": "2025-06-13",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_6440a87a",
+    "property": {
+      "street": "7632 Enfield Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78747",
+      "county": "Travis",
+      "legal_description": "Lot 17, Block 5, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Dakota Scott",
+      "buyer_name": "Kayden King"
+    },
+    "price": 2252000,
+    "trec": {
+      "sales_price_total": 2252000,
+      "cash_portion": 675600,
+      "financing_type": "FHA",
+      "earnest_money": 3000,
+      "option_fee": 500,
+      "title_company": "Heritage Title Company",
+      "hoa": "Barton Hills HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-07-09"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 2162693,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_fbbae6fb",
+        "agent_name": "Elliot Hernandez",
+        "commission_percent": 0.035,
+        "commission_amount": 78820.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_126d9504",
+        "brokerage_name": "Capital City Realty Group",
+        "agent_id": "agt_a4391b8d",
+        "agent_name": "Kayden Martinez",
+        "commission_percent": 0.03,
+        "commission_amount": 67560.0
+      }
+    },
+    "title_company": "Heritage Title Company",
+    "status": "Closed",
+    "close_date": "2025-07-09",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_f83204e1",
+    "property": {
+      "street": "3575 Cesar Chavez St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78722",
+      "county": "Travis",
+      "legal_description": "Lot 9, Block 10, Zilker"
+    },
+    "parties": {
+      "seller_name": "Shawn Wilson",
+      "buyer_name": "Reese Garcia"
+    },
+    "price": 883000,
+    "trec": {
+      "sales_price_total": 883000,
+      "cash_portion": 176600,
+      "financing_type": "VA",
+      "earnest_money": 10000,
+      "option_fee": 150,
+      "title_company": "Heritage Title Company",
+      "hoa": "Circle C Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-09-11"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 871149,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_d9b6194e",
+        "brokerage_name": "Vivid Homes ATX",
+        "agent_id": "agt_e74c56dd",
+        "agent_name": "Shawn Clark",
+        "commission_percent": 0.0325,
+        "commission_amount": 28697.5
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_28e9ed98",
+        "agent_name": "Shawn Hernandez",
+        "commission_percent": 0.03,
+        "commission_amount": 26490.0
+      }
+    },
+    "title_company": "Heritage Title Company",
+    "status": "Closed",
+    "close_date": "2025-09-11",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_ac8817d5",
+    "property": {
+      "street": "4086 Riverside Dr",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78724",
+      "county": "Travis",
+      "legal_description": "Lot 16, Block 9, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Sam Young",
+      "buyer_name": "Emerson Scott"
+    },
+    "price": 1021000,
+    "trec": {
+      "sales_price_total": 1021000,
+      "cash_portion": 306300,
+      "financing_type": "VA",
+      "earnest_money": 15000,
+      "option_fee": 150,
+      "title_company": "Independence Title",
+      "hoa": "Circle C Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-07-31"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 1075716,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_01da22c5",
+        "agent_name": "Parker Nguyen",
+        "commission_percent": 0.035,
+        "commission_amount": 35735.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_d9b6194e",
+        "brokerage_name": "Vivid Homes ATX",
+        "agent_id": "agt_4e67eb92",
+        "agent_name": "Kayden Lopez",
+        "commission_percent": 0.025,
+        "commission_amount": 25525.0
+      }
+    },
+    "title_company": "Independence Title",
+    "status": "Closed",
+    "close_date": "2025-07-31",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_fde55730",
+    "property": {
+      "street": "1747 Duval St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78724",
+      "county": "Travis",
+      "legal_description": "Lot 6, Block 5, Barton Creek West"
+    },
+    "parties": {
+      "seller_name": "Sage Scott",
+      "buyer_name": "Riley Wilson"
+    },
+    "price": 595000,
+    "trec": {
+      "sales_price_total": 595000,
+      "cash_portion": 119000,
+      "financing_type": "Cash",
+      "earnest_money": 5000,
+      "option_fee": 250,
+      "title_company": "Austin Title",
+      "hoa": "Steiner Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-05-29"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 629624,
+      "listing_commission_percent": 0.03,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_509bbcce",
+        "brokerage_name": "Bat City Brokers",
+        "agent_id": "agt_947d5771",
+        "agent_name": "Sydney Patel",
+        "commission_percent": 0.03,
+        "commission_amount": 17850.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_14f04ba3",
+        "agent_name": "Kayden Johnson",
+        "commission_percent": 0.025,
+        "commission_amount": 14875.0
+      }
+    },
+    "title_company": "Austin Title",
+    "status": "Closed",
+    "close_date": "2025-05-29",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_c9581ae6",
+    "property": {
+      "street": "4236 Braker Ln",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78705",
+      "county": "Travis",
+      "legal_description": "Lot 13, Block 8, Barton Creek West"
+    },
+    "parties": {
+      "seller_name": "Harper Johnson",
+      "buyer_name": "Riley Lopez"
+    },
+    "price": 306000,
+    "trec": {
+      "sales_price_total": 306000,
+      "cash_portion": 91800,
+      "financing_type": "FHA",
+      "earnest_money": 15000,
+      "option_fee": 500,
+      "title_company": "Heritage Title Company",
+      "hoa": "Circle C Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-01-31"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 330757,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_81be6b85",
+        "agent_name": "Kendall Ng",
+        "commission_percent": 0.035,
+        "commission_amount": 10710.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_509bbcce",
+        "brokerage_name": "Bat City Brokers",
+        "agent_id": "agt_041a4db7",
+        "agent_name": "Rory Scott",
+        "commission_percent": 0.025,
+        "commission_amount": 7650.0
+      }
+    },
+    "title_company": "Heritage Title Company",
+    "status": "Closed",
+    "close_date": "2025-01-31",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_70dd8405",
+    "property": {
+      "street": "1725 Duval St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78717",
+      "county": "Travis",
+      "legal_description": "Lot 22, Block 2, Mueller"
+    },
+    "parties": {
+      "seller_name": "Quinn Martinez",
+      "buyer_name": "Reese Nguyen"
+    },
+    "price": 2076000,
+    "trec": {
+      "sales_price_total": 2076000,
+      "cash_portion": 415200,
+      "financing_type": "VA",
+      "earnest_money": 15000,
+      "option_fee": 350,
+      "title_company": "Texas National Title",
+      "hoa": "Steiner Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-02-04"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 2213750,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_d9b6194e",
+        "brokerage_name": "Vivid Homes ATX",
+        "agent_id": "agt_e74c56dd",
+        "agent_name": "Shawn Clark",
+        "commission_percent": 0.035,
+        "commission_amount": 72660.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_01da22c5",
+        "agent_name": "Parker Nguyen",
+        "commission_percent": 0.025,
+        "commission_amount": 51900.0
+      }
+    },
+    "title_company": "Texas National Title",
+    "status": "Closed",
+    "close_date": "2025-02-04",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_72a0ed0c",
+    "property": {
+      "street": "7065 Burnet Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78742",
+      "county": "Travis",
+      "legal_description": "Lot 5, Block 5, Mueller"
+    },
+    "parties": {
+      "seller_name": "Taylor Johnson",
+      "buyer_name": "Casey Clark"
+    },
+    "price": 366000,
+    "trec": {
+      "sales_price_total": 366000,
+      "cash_portion": 109800,
+      "financing_type": "FHA",
+      "earnest_money": 15000,
+      "option_fee": 150,
+      "title_company": "Austin Title",
+      "hoa": "Circle C Ranch HOA",
+      "seller_contribution": 3660,
+      "close_date": "2025-04-16"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 360408,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_d32b0979",
+        "agent_name": "Alex Patel",
+        "commission_percent": 0.0325,
+        "commission_amount": 11895.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_71384f7f",
+        "agent_name": "Skye Nguyen",
+        "commission_percent": 0.025,
+        "commission_amount": 9150.0
+      }
+    },
+    "title_company": "Austin Title",
+    "status": "Closed",
+    "close_date": "2025-04-16",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_5ccc571f",
+    "property": {
+      "street": "4202 Congress Ave",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78744",
+      "county": "Travis",
+      "legal_description": "Lot 27, Block 10, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Avery Wilson",
+      "buyer_name": "Harper Johnson"
+    },
+    "price": 1256000,
+    "trec": {
+      "sales_price_total": 1256000,
+      "cash_portion": 376800,
+      "financing_type": "VA",
+      "earnest_money": 15000,
+      "option_fee": 150,
+      "title_company": "Texas National Title",
+      "hoa": "Barton Hills HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-06-19"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 1370800,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_126d9504",
+        "brokerage_name": "Capital City Realty Group",
+        "agent_id": "agt_a4391b8d",
+        "agent_name": "Kayden Martinez",
+        "commission_percent": 0.0325,
+        "commission_amount": 40820.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_71384f7f",
+        "agent_name": "Skye Nguyen",
+        "commission_percent": 0.03,
+        "commission_amount": 37680.0
+      }
+    },
+    "title_company": "Texas National Title",
+    "status": "Closed",
+    "close_date": "2025-06-19",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_81b928cb",
+    "property": {
+      "street": "1813 Barton Springs Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78745",
+      "county": "Travis",
+      "legal_description": "Lot 16, Block 5, Zilker"
+    },
+    "parties": {
+      "seller_name": "Kendall Scott",
+      "buyer_name": "Jordan Allen"
+    },
+    "price": 1872000,
+    "trec": {
+      "sales_price_total": 1872000,
+      "cash_portion": 374400,
+      "financing_type": "VA",
+      "earnest_money": 3000,
+      "option_fee": 500,
+      "title_company": "Stewart Title Austin",
+      "hoa": "Steiner Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-06-18"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 2058342,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_71384f7f",
+        "agent_name": "Skye Nguyen",
+        "commission_percent": 0.0325,
+        "commission_amount": 60840.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_d32b0979",
+        "agent_name": "Alex Patel",
+        "commission_percent": 0.025,
+        "commission_amount": 46800.0
+      }
+    },
+    "title_company": "Stewart Title Austin",
+    "status": "Closed",
+    "close_date": "2025-06-18",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_e43506fa",
+    "property": {
+      "street": "4819 Clarkson Ave Apt 249",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78708",
+      "county": "Travis",
+      "legal_description": "Lot 1, Block 10, Mueller"
+    },
+    "parties": {
+      "seller_name": "Sage Martinez",
+      "buyer_name": "Parker Scott"
+    },
+    "price": 321000,
+    "trec": {
+      "sales_price_total": 321000,
+      "cash_portion": 0,
+      "financing_type": "FHA",
+      "earnest_money": 15000,
+      "option_fee": 500,
+      "title_company": "Independence Title",
+      "hoa": "Mueller Community HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-03-13"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 324847,
+      "listing_commission_percent": 0.025,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_126d9504",
+        "brokerage_name": "Capital City Realty Group",
+        "agent_id": "agt_a4391b8d",
+        "agent_name": "Kayden Martinez",
+        "commission_percent": 0.025,
+        "commission_amount": 8025.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_28e9ed98",
+        "agent_name": "Shawn Hernandez",
+        "commission_percent": 0.03,
+        "commission_amount": 9630.0
+      }
+    },
+    "title_company": "Independence Title",
+    "status": "Closed",
+    "close_date": "2025-03-13",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_85259980",
+    "property": {
+      "street": "7583 Bee Cave Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78713",
+      "county": "Travis",
+      "legal_description": "Lot 30, Block 10, Hyde Park"
+    },
+    "parties": {
+      "seller_name": "Emerson Lopez",
+      "buyer_name": "Payton Nguyen"
+    },
+    "price": 301000,
+    "trec": {
+      "sales_price_total": 301000,
+      "cash_portion": 0,
+      "financing_type": "VA",
+      "earnest_money": 10000,
+      "option_fee": 350,
+      "title_company": "Heritage Title Company",
+      "hoa": "Steiner Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-05-09"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 315194,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.025
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_d9b6194e",
+        "brokerage_name": "Vivid Homes ATX",
+        "agent_id": "agt_e74c56dd",
+        "agent_name": "Shawn Clark",
+        "commission_percent": 0.035,
+        "commission_amount": 10535.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_01da22c5",
+        "agent_name": "Parker Nguyen",
+        "commission_percent": 0.025,
+        "commission_amount": 7525.0
+      }
+    },
+    "title_company": "Heritage Title Company",
+    "status": "Closed",
+    "close_date": "2025-05-09",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_dc32f567",
+    "property": {
+      "street": "9142 Bee Cave Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78721",
+      "county": "Travis",
+      "legal_description": "Lot 28, Block 4, Zilker"
+    },
+    "parties": {
+      "seller_name": "Quinn Torres",
+      "buyer_name": "Kendall Davis"
+    },
+    "price": 506000,
+    "trec": {
+      "sales_price_total": 506000,
+      "cash_portion": 151800,
+      "financing_type": "VA",
+      "earnest_money": 5000,
+      "option_fee": 500,
+      "title_company": "Texas National Title",
+      "hoa": "Steiner Ranch HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-06-24"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 535807,
+      "listing_commission_percent": 0.025,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_d32b0979",
+        "agent_name": "Alex Patel",
+        "commission_percent": 0.025,
+        "commission_amount": 12650.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_28e9ed98",
+        "agent_name": "Shawn Hernandez",
+        "commission_percent": 0.03,
+        "commission_amount": 15180.0
+      }
+    },
+    "title_company": "Texas National Title",
+    "status": "Closed",
+    "close_date": "2025-06-24",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_c1c00f16",
+    "property": {
+      "street": "1744 Clarkson Ave",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78759",
+      "county": "Travis",
+      "legal_description": "Lot 15, Block 1, Zilker"
+    },
+    "parties": {
+      "seller_name": "Riley Young",
+      "buyer_name": "Payton Lopez"
+    },
+    "price": 2278000,
+    "trec": {
+      "sales_price_total": 2278000,
+      "cash_portion": 683400,
+      "financing_type": "Conventional",
+      "earnest_money": 15000,
+      "option_fee": 150,
+      "title_company": "Austin Title",
+      "hoa": "None",
+      "seller_contribution": 22780,
+      "close_date": "2025-06-23"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 2501841,
+      "listing_commission_percent": 0.035,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_509bbcce",
+        "brokerage_name": "Bat City Brokers",
+        "agent_id": "agt_947d5771",
+        "agent_name": "Sydney Patel",
+        "commission_percent": 0.035,
+        "commission_amount": 79730.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_5c468859",
+        "agent_name": "Reese Clark",
+        "commission_percent": 0.03,
+        "commission_amount": 68340.0
+      }
+    },
+    "title_company": "Austin Title",
+    "status": "Closed",
+    "close_date": "2025-06-23",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_51f0cd5a",
+    "property": {
+      "street": "3946 Riverside Dr Apt 383",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78706",
+      "county": "Travis",
+      "legal_description": "Lot 14, Block 2, Zilker"
+    },
+    "parties": {
+      "seller_name": "Sage Patel",
+      "buyer_name": "Sydney Martinez"
+    },
+    "price": 315000,
+    "trec": {
+      "sales_price_total": 315000,
+      "cash_portion": 94500,
+      "financing_type": "VA",
+      "earnest_money": 10000,
+      "option_fee": 500,
+      "title_company": "Texas National Title",
+      "hoa": "Barton Hills HOA",
+      "seller_contribution": 3150,
+      "close_date": "2025-02-09"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 339523,
+      "listing_commission_percent": 0.025,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_62a841ea",
+        "brokerage_name": "Bluebonnet Estates & Co.",
+        "agent_id": "agt_d32b0979",
+        "agent_name": "Alex Patel",
+        "commission_percent": 0.025,
+        "commission_amount": 7875.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_28e9ed98",
+        "agent_name": "Shawn Hernandez",
+        "commission_percent": 0.03,
+        "commission_amount": 9450.0
+      }
+    },
+    "title_company": "Texas National Title",
+    "status": "Closed",
+    "close_date": "2025-02-09",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_d0e6a324",
+    "property": {
+      "street": "4045 Braker Ln Apt 74",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78715",
+      "county": "Travis",
+      "legal_description": "Lot 15, Block 5, Allandale"
+    },
+    "parties": {
+      "seller_name": "Jamie Garcia",
+      "buyer_name": "Shawn Allen"
+    },
+    "price": 1600000,
+    "trec": {
+      "sales_price_total": 1600000,
+      "cash_portion": 0,
+      "financing_type": "Conventional",
+      "earnest_money": 15000,
+      "option_fee": 250,
+      "title_company": "Austin Title",
+      "hoa": "Mueller Community HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-07-19"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 1609961,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_5c468859",
+        "agent_name": "Reese Clark",
+        "commission_percent": 0.0325,
+        "commission_amount": 52000.0
+      },
+      "buyer": {
+        "brokerage_id": "brkg_509bbcce",
+        "brokerage_name": "Bat City Brokers",
+        "agent_id": "agt_041a4db7",
+        "agent_name": "Rory Scott",
+        "commission_percent": 0.03,
+        "commission_amount": 48000.0
+      }
+    },
+    "title_company": "Austin Title",
+    "status": "Closed",
+    "close_date": "2025-07-19",
+    "notes": "Mock data"
+  },
+  {
+    "transaction_id": "txn_5b57e4b7",
+    "property": {
+      "street": "9470 Cesar Chavez St",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78745",
+      "county": "Travis",
+      "legal_description": "Lot 10, Block 1, Zilker"
+    },
+    "parties": {
+      "seller_name": "Kendall Wilson",
+      "buyer_name": "Avery Torres"
+    },
+    "price": 2493000,
+    "trec": {
+      "sales_price_total": 2493000,
+      "cash_portion": 498600,
+      "financing_type": "FHA",
+      "earnest_money": 5000,
+      "option_fee": 500,
+      "title_company": "Heritage Title Company",
+      "hoa": "Barton Hills HOA",
+      "seller_contribution": 0,
+      "close_date": "2025-07-19"
+    },
+    "listing_agreement": {
+      "listing_start": "2025-01-01",
+      "listing_end": "2025-12-31",
+      "exclusive_right_to_sell": true,
+      "original_list_price": 2626492,
+      "listing_commission_percent": 0.0325,
+      "buyer_broker_offer_percent": 0.03
+    },
+    "sides": {
+      "listing": {
+        "brokerage_id": "brkg_0c768217",
+        "brokerage_name": "Quiet Dog Brokerage",
+        "agent_id": "agt_01da22c5",
+        "agent_name": "Parker Nguyen",
+        "commission_percent": 0.0325,
+        "commission_amount": 81022.5
+      },
+      "buyer": {
+        "brokerage_id": "brkg_be516aa6",
+        "brokerage_name": "Live Oak Realty Partners",
+        "agent_id": "agt_ebc94a49",
+        "agent_name": "Jamie King",
+        "commission_percent": 0.03,
+        "commission_amount": 74790.0
+      }
+    },
+    "title_company": "Heritage Title Company",
+    "status": "Closed",
+    "close_date": "2025-07-19",
+    "notes": "Mock data"
+  }
+]
